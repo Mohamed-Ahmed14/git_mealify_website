@@ -1,0 +1,315 @@
+.navbar {
+    z-index: 99;
+}
+
+.navbar .title-nav {
+    color: rgb(33, 37, 41);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.item-color {
+    color: black !important;
+}
+
+#home {
+    background-color: #eee;
+    .home-image:hover {
+        transform: rotate(360deg);
+        transition: all 4s;
+    }
+    .home-caption h2 {
+        font-family: "Amatic SC", sans-serif;
+        font-weight: 700;
+        font-size: 65px;
+    }
+
+}
+
+@media screen and (min-width:500px) {
+    .caption-sm-center {
+        text-align: center;
+    }
+}
+
+/* End of home style */
+
+#chefs {
+    h3 {
+        font-family: "Amatic SC", sans-serif;
+        font-weight: 700;
+        font-size: 50px;
+    }
+
+    .card {
+        transition: all 1s;
+        border-radius: 10px;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    .card .picture {
+        position: relative;
+    }
+
+    .card .card-img-top {
+        border-radius: 10px;
+    }
+
+    .card .picture::before {
+        content: "";
+        position: absolute;
+        height: 60px;
+        width: 100%;
+        bottom: 0%;
+        background-image: url(../images/team-shape.svg);
+        background-repeat: repeat-x;
+    }
+}
+
+/* End of chefs style */
+
+#gallery {
+    background-color: #eee;
+
+    h3 {
+        font-family: "Amatic SC", sans-serif;
+        font-weight: 700;
+        font-size: 50px;
+    }
+
+    .parent {
+        margin: 12px 12px 48px;
+        display: grid;
+
+        grid-template-areas:
+            "div1 div2 div3"
+            "div1 div2 div3"
+            "div4 div2 div5"
+            "div4 div2 div5"
+            "div4 div2 div6"
+            "div4 div7 div6"
+            ". div7 ."
+        ;
+        grid-column-gap: 12px;
+        grid-row-gap: 12px;
+        /* grid-template-columns: 200px; */
+        /* height: 100vh; */
+        grid-template-rows: repeat(7, 100px);
+    }
+
+    .parent>div {
+        border: white solid 4px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .parent>div:hover img {
+        transition: all 1s;
+    }
+
+    .meal-layer {
+        background-color: rgba(0, 0, 0, 0.5);
+        /* top: 100%; */
+        transition: all 1s;
+    }
+
+    .parent>div:hover .meal-layer {
+        top: 0% !important;
+    }
+
+    .parent>div:hover img {
+        transform: scale(1.1);
+    }
+
+    .div1 {
+        grid-area: div1;
+        width: 33.33%;
+        height: 80px;
+    }
+
+    .div2 {
+        grid-area: div2;
+    }
+
+    .div3 {
+        grid-area: div3;
+    }
+
+    .div4 {
+        grid-area: div4;
+    }
+
+    .div5 {
+        grid-area: div5;
+    }
+
+    .div6 {
+        grid-area: div6;
+    }
+
+    .div7 {
+        grid-area: div7;
+    }
+
+    @media screen and (min-width:500px) {
+
+        .parent {
+            grid-template-rows: repeat(19, 100px);
+            grid-template-areas:
+                "div1"
+                "div1"
+                "div2"
+                "div2"
+                "div2"
+                "div2"
+                "div2"
+                "div3"
+                "div3"
+                "div4"
+                "div4"
+                "div4"
+                "div4"
+                "div5"
+                "div5"
+                "div6"
+                "div6"
+                "div7"
+                "div7"
+            ;
+        }
+    }
+
+    @media screen and (min-width:768px) {
+
+
+        .parent {
+            grid-template-rows: repeat(10, 100px);
+            grid-template-areas:
+                "div1 div2"
+                "div1 div2"
+                "div3 div2"
+                "div3 div2"
+                "div4 div2"
+                "div4 div5"
+                "div4 div5"
+                "div4 div6"
+                "div7 div6"
+                "div7 ."
+            ;
+        }
+    }
+
+    @media screen and (min-width:992px) {
+
+        .parent {
+            grid-template-rows: repeat(7, 100px);
+            grid-template-areas:
+                "div1 div2 div3"
+                "div1 div2 div3"
+                "div4 div2 div5"
+                "div4 div2 div5"
+                "div4 div2 div6"
+                "div4 div7 div6"
+                ". div7 ."
+            ;
+        }
+    }
+
+
+
+}
+
+/* End of gallery style */
+
+#contact {
+    h3 {
+        font-family: "Amatic SC", sans-serif;
+        font-weight: 700;
+        font-size: 50px;
+    }
+
+    .contact-info {
+        background-color: #eee;
+    }
+
+    .contact-info .icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        position: relative;
+    }
+
+    .container-fluid {
+        background-image: url(../images/textured-metal-background.jpg);
+        background-position: center center;
+        background-size: cover;
+
+    }
+
+    .mealify-img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .border-line {
+        width: 100%;
+        height: 1px;
+        background-color: white;
+        margin: 1px;
+    }
+
+    .social-icons {
+        cursor: pointer;
+    }
+
+    /* .social-icons .icon {
+        width: 30px;
+        height: 30px;
+        background-color: white;
+        border-radius: 50%;
+    } */
+
+    /* .sub-btn {
+        position: relative;
+    }
+
+    .sub-btn::after {
+        content: "ahmed";
+        position: absolute;
+        width: 16px;
+        height: 16px;
+        background-color: yellow;
+        right: 10%;
+        top: 0%;
+    } */
+
+    .links li {
+        width: 40%;
+        margin: 5px 5px;
+        transition: all 1s;
+        padding: 5px;
+    }
+
+    .links a {
+        text-decoration: none;
+        color: white;
+    }
+
+    .links li:hover {
+        background-color: grey;
+        transform: translateX(10px);
+    }
+
+
+    /* .contact-icons {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background-color: red;
+    } */
+}
+
+/* End of contact style */
